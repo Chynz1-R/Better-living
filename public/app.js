@@ -98,7 +98,8 @@ V.privacy=()=>`<main>${head('Privacy',L.account()?['me','Me']:['welcome','Back']
 <p><b>What we can see:</b> your email address, when you signed up, when you last synced, and how big your locked file is.</p>
 <p><b>What we can’t see:</b> everything you log or type about yourself. It is encrypted on your device with a key only you have. We store the locked copy.</p>
 <p><b>Where:</b> the database is in Sydney, run by Supabase. The app’s pages are served by Vercel. Those companies, and the network you use, see normal connection details such as your IP address. We keep a scrambled copy of the IP for up to about two days to stop abuse.</p>
-<p><b>No ads, no trackers, no selling data.</b></p>
+<p><b>Speed checks:</b> Vercel Speed Insights measures how fast the app loads and responds, with your device and browser type and rough location. It can note which part of a page was slow, like a button. It never gets your logs or your email.</p>
+<p><b>No ads, no ad trackers, no selling data.</b></p>
 <p><b>Leaving:</b> in Me you can download everything, or delete your account. Deleting removes your account and locked file from the live database straight away.</p>
 <p><b>Shared phone?</b> Sign out when you finish. While you are signed in, anyone who can unlock the phone can open the app.</p></main>`;
 V.help=()=>`<main>${head('Get help now',L.account()?['me','Me']:['welcome','Back'])}<p>You do not need to be in crisis to call. In danger? Call 000.</p><ul class="links">${HELP.map(h=>`<li><a href="tel:${h[1].replace(/ /g,'')}"><span>${h[0]}: ${h[1]}<small>${h[2]}</small></span></a></li>`).join('')}</ul><p class="small">Australian numbers. Elsewhere, <a href="https://findahelpline.com" rel="noreferrer" target="_blank">findahelpline.com</a> lists local ones.</p></main>`;
